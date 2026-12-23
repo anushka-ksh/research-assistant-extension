@@ -21,7 +21,7 @@ async function summarizeText() {
             showResult('Please select some text first!');
             return;
         }
-        const response =await fetch('http://localhost:8081/api/research/process',{
+        const response =await fetch('https://research-assistant-api-iffr.onrender.com/api/research/process',{
             method: 'POST',
             headers:{'Content-Type': 'application/json'},
             body:JSON.stringify({content:result, operation: 'summarize'})

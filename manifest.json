@@ -20,7 +20,7 @@
         "service_worker": "background.js"
     },
     "host_permissions": [
-        "http://localhost:8081/*",
+        "https://research-assistant-api-iffr.onrender.com/*",
         "<all_urls>"
     ],
     "content_security_policy": {
